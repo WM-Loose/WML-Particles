@@ -1,4 +1,4 @@
-# WML Particles 1.1.1
+# WML Particles 1.1.2
 
 **Interaktive Partikel- und Schneeflocken-Hintergründe für Joomla 5 und Joomla 6**
 
