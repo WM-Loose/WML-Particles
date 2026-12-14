@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+  <name>System-WML-Particles</name><author>WM-Loose</author><creationDate>2026-10</creationDate><version>1.1.1</version>
+  <description>Vollständige WML-Particles-Engine für normale Joomla-Module. Die CSS-Klasse wml-particles wird im Modul unter Erweitert → Modulklasse eingetragen. Astroid ist nicht erforderlich.</description>
+  <license>GNU General Public License version 2 or later</license>
+  <files><filename plugin="wmparticlessection">wmparticlessection.php</filename><filename>wmparticlessection.xml</filename><filename>README.txt</filename></files>
+  <media destination="plg_system_wmparticlessection" folder="media"><folder>css</folder><folder>js</folder></media>
+  <config><fields name="params"><fieldset name="basic" label="Partikel-Einstellungen">
+        <field name="display_mode" type="list" label="Darstellungsart" default="standard">
+          <option value="standard">Standard – Partikel und Verbindungslinien</option>
+          <option value="winter">Winter – Schneeflocken</option>
+        </field>
+    <field name="note" type="note" label="Verwendung" description="Bei einem normalen Joomla-Modul unter Erweitert → Modulklasse exakt wml-particles eintragen. Die Integration funktioniert unabhängig von Astroid." />
+    <field name="particle_count" type="number" label="Partikelanzahl" default="65" min="10" max="180" step="5" />
+    <field name="particle_color" type="color" label="Partikelfarbe" default="#1aa4e0" />
+    <field name="line_color" type="color" label="Linienfarbe" default="#1aa4e0" showon="display_mode:standard" />
+    <field name="line_opacity" type="number" label="Linien-Deckkraft (0–1)" default="0.35" min="0" max="1" step="0.05" showon="display_mode:standard" />
+    <field name="line_width" type="number" label="Linienstärke (px)" default="1" min="0.25" max="10" step="0.25" showon="display_mode:standard" />
+    <field name="particle_size" type="number" label="Maximale Partikelgröße" default="4" min="1" max="10" step="1" />
+    <field name="speed" type="number" label="Bewegungsgeschwindigkeit" default="2" min="0" max="20" step="0.1" />
+    <field name="link_distance" type="number" label="Verbindungsabstand (px)" default="140" min="40" max="300" step="10" />
+    <field name="background_type" type="list" label="Hintergrundtyp" default="transparent"><option value="transparent">Transparent</option><option value="color">Farbe</option></field>
+    <field name="background" type="list" label="Hintergrundfarbe" default="custom" showon="background_type:color"><option value="dark">Dunkel</option><option value="white">Weiß</option><option value="custom">Eigene Farbe</option></field>
+    <field name="background_color" type="color" label="Eigene Hintergrundfarbe" default="#071923" showon="background_type:color[AND]background:custom" />
+    <field name="interaction" type="list" label="Mausinteraktion" default="none"><option value="drag">Partikel mit gedrückter Maustaste ziehen</option><option value="grab">Linien zum Mauszeiger</option><option value="both">Ziehen und Grab-Linien</option><option value="none">Keine Mausinteraktion</option></field>
+    <field name="click_push" type="radio" label="Beim Klicken Partikel hinzufügen" default="0" class="btn-group btn-group-yesno"><option value="1">Ja</option><option value="0">Nein</option></field>
+    <field name="mobile_count" type="number" label="Partikelanzahl auf Mobilgeräten" default="30" min="5" max="100" step="5" />
+    <field name="respect_motion" type="radio" label="Animation bei Bewegung reduzieren deaktivieren" default="1" class="btn-group btn-group-yesno"><option value="1">Ja</option><option value="0">Nein</option></field>
+  </fieldset></fields></config>
+</extension>

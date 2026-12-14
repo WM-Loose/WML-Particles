@@ -1,0 +1,5 @@
+This Joomla module, including its custom PHP, JavaScript, CSS, and integration code, is provided under the GNU General Public License version 2 or later (GPL-2.0-or-later).
+
+This module uses a custom Canvas-based particle animation and does not include or load the third-party particles.js library by Vincent Garreau.
+
+The module's source code is provided under the terms of the GNU General Public License version 2 or later. For the full license text, see the GNU General Public License: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html

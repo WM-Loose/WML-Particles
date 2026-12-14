@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+  <name>WML Particles</name>
+  <author>WM-Loose</author>
+  <creationDate>2026-10-09</creationDate>
+  <version>1.1.1</version>
+  <description>Lokaler interaktiver Partikel-Hintergrund mit ziehbaren Partikeln für Joomla 5 und 6; ohne externes CDN.</description>
+  <license>GNU General Public License version 2 or later</license>
+  <files>
+    <filename module="mod_wmparticles">mod_wmparticles.php</filename>
+    <filename>mod_wmparticles.xml</filename>
+    <filename>LICENSE.txt</filename>
+    <filename>README.txt</filename>
+    <folder>tmpl</folder>
+  </files>
+  <media destination="mod_wmparticles" folder="media">
+    <folder>css</folder>
+    <folder>js</folder>
+  </media>
+  <config>
+    <fields name="params">
+      <fieldset name="basic" label="Partikel-Einstellungen">
+        <field name="display_mode" type="list" label="Darstellungsart" default="standard">
+          <option value="standard">Standard – Partikel und Verbindungslinien</option>
+          <option value="winter">Winter – Schneeflocken</option>
+        </field>
+        <field name="particle_count" type="number" label="Partikelanzahl" default="65" min="10" max="180" step="5" />
+        <field name="particle_color" type="color" label="Partikelfarbe" default="#1aa4e0" />
+        <field name="line_color" type="color" label="Linienfarbe" default="#1aa4e0" showon="display_mode:standard" />
+        <field name="line_opacity" type="number" label="Linien-Deckkraft (0–1)" default="0.35" min="0" max="1" step="0.05" showon="display_mode:standard" />
+        <field name="line_width" type="number" label="Linienstärke (px)" default="1" min="0.25" max="10" step="0.25" showon="display_mode:standard" />
+        <field name="particle_size" type="number" label="Maximale Partikelgröße" default="4" min="1" max="10" step="1" />
+        <field name="speed" type="number" label="Bewegungsgeschwindigkeit" default="2" min="0" max="20" step="0.1" />
+        <field name="link_distance" type="number" label="Verbindungsabstand (px)" default="140" min="40" max="300" step="10" />
+        <field name="height" type="number" label="Mindesthöhe (px)" default="320" min="80" max="1600" step="20" />
+        <field name="background_type" type="list" label="Hintergrundtyp" default="color">
+          <option value="color">Farbe</option>
+          <option value="image">Bild aus dem Images-Ordner</option>
+          <option value="transparent">Transparent</option>
+        </field>
+        <field name="background" type="list" label="Hintergrundfarbe" default="custom" showon="background_type:color">
+          <option value="dark">Dunkel</option>
+          <option value="white">Weiß</option>
+          <option value="custom">Eigene Farbe</option>
+        </field>
+        <field name="background_color" type="color" label="Eigene Hintergrundfarbe" default="#071923" showon="background_type:color[AND]background:custom" />
+        <field name="background_image" type="media" label="Hintergrundbild" directory="images" preview="true" showon="background_type:image" />
+        <field name="background_image_size" type="list" label="Bildgröße" default="cover" showon="background_type:image">
+          <option value="cover">Fläche ausfüllen (Cover)</option>
+          <option value="contain">Ganzes Bild anzeigen (Contain)</option>
+          <option value="auto">Originalgröße</option>
+        </field>
+        <field name="background_image_position" type="list" label="Bildposition" default="center center" showon="background_type:image">
+          <option value="center center">Mitte</option>
+          <option value="center top">Oben mittig</option>
+          <option value="center bottom">Unten mittig</option>
+          <option value="left center">Links</option>
+          <option value="right center">Rechts</option>
+        </field>
+        <field name="interaction" type="list" label="Mausinteraktion" default="drag">
+          <option value="drag">Partikel mit gedrückter Maustaste ziehen</option>
+          <option value="grab">Linien zum Mauszeiger (Grab)</option>
+          <option value="both">Ziehen und Grab-Linien</option>
+          <option value="none">Keine Mausinteraktion</option>
+        </field>
+        <field name="click_push" type="radio" label="Beim Klicken Partikel hinzufügen" default="0" class="btn-group btn-group-yesno">
+          <option value="1">Ja</option><option value="0">Nein</option>
+        </field>
+        <field name="z_index" type="list" label="Ebene" default="0">
+          <option value="0">Im Modul (über Hintergrund)</option>
+          <option value="-1">Hinter Modulinhalt</option>
+        </field>
+        <field name="mobile_count" type="number" label="Partikelanzahl auf Mobilgeräten" default="30" min="5" max="100" step="5" />
+        <field name="respect_motion" type="radio" label="Animation bei 'Bewegung reduzieren' deaktivieren" default="1" class="btn-group btn-group-yesno">
+          <option value="1">Ja</option><option value="0">Nein</option>
+        </field>
+      </fieldset>
+      <fieldset name="advanced" label="Erweitert">
+        <field name="custom_class" type="text" label="Zusätzliche CSS-Klasse" default="" />
+      </fieldset>
+    </fields>
+  </config>
+</extension>
