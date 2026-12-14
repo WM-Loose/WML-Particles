@@ -101,6 +101,8 @@ GPL-2.0-or-later. Lizenzhinweise befinden sich beim Modul. Weitere Informationen
 
 ---
 
+**Bedienungsanleitung:** [Deutsch und Englisch – Installation, Modul und Astroid-Plugin](BEDIENUNGSANLEITUNG.md)
+
 **Entwickelt von WM-Loose – Webdesign & Medien**  
 https://www.wm-loose.de
 
