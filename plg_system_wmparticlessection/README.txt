@@ -1,4 +1,4 @@
-# System-WML-Particles – Plugin 1.1.1
+# System-WML-Particles – Plugin 1.1.2
 
 Das Plugin ergänzt normale Joomla-Module um einen Partikel- oder Winterhintergrund. Im gewünschten Joomla-Modul unter **Erweitert → Modulklasse** exakt **wml-particles** eintragen. Astroid ist nicht erforderlich; die Klasse wird nicht an Astroid-Sections oder Modulpositionen eingetragen.
 

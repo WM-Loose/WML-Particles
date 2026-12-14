@@ -35,6 +35,11 @@ $bgCss = $backgroundType === 'transparent' ? 'transparent' : ($background === 'd
 $backgroundImage = '';
 if ($backgroundType === 'image') {
     $imagePath = trim((string) $params->get('background_image', ''));
+    // Strip Joomla 4/5/6 media field suffix (#joomlaImage://...?width=..&height=..).
+    if ($imagePath !== '') {
+        $cleanImage = HTMLHelper::cleanImageURL($imagePath);
+        $imagePath = is_object($cleanImage) && isset($cleanImage->url) ? (string) $cleanImage->url : '';
+    }
     // Normalize the Joomla Media field value to a local path under /images.
     $imagePath = str_replace('\\', '/', $imagePath);
     $imagePath = preg_replace('~[\r\n]~', '', $imagePath);
@@ -53,6 +58,9 @@ if ($backgroundType === 'image') {
 $imageSize = in_array($params->get('background_image_size', 'cover'), ['cover', 'contain', 'auto'], true) ? $params->get('background_image_size', 'cover') : 'cover';
 $imagePosition = in_array($params->get('background_image_position', 'center center'), ['center center', 'center top', 'center bottom', 'left center', 'right center'], true) ? $params->get('background_image_position', 'center center') : 'center center';
 $interaction = $params->get('interaction', 'drag');
+if (!in_array($interaction, ['drag', 'grab', 'both', 'none'], true)) {
+    $interaction = 'drag';
+}
 $zIndex = $params->get('z_index', '0') === '-1' ? -1 : 0;
 $clickPush = (int) $params->get('click_push', 0) === 1;
 $reduceMotion = (int) $params->get('respect_motion', 1) === 1;

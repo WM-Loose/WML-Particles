@@ -2,11 +2,11 @@
 <extension type="package" method="upgrade">
   <name>WML Particles</name>
   <packagename>wmparticles</packagename>
-  <version>1.1.1</version>
+  <version>1.1.2</version>
   <creationDate>2026-12-14</creationDate>
   <author>WM-Loose</author>
   <license>GNU General Public License version 2 or later</license>
-  <description>WML Particles 1.1.1 für Joomla 5 und 6: eigenständiges Partikelmodul und System-Plugin für normale Joomla-Module mit der CSS-Klasse wml-particles. Mit Standard- und Winterdarstellung.</description>
+  <description>WML Particles 1.1.2 für Joomla 5 und 6: eigenständiges Partikelmodul und System-Plugin für normale Joomla-Module mit der CSS-Klasse wml-particles. Mit Standard- und Winterdarstellung.</description>
   <scriptfile>script.php</scriptfile>
   <files>
     <file type="plugin" id="wmparticlessection" group="system">plg_system_wmparticlessection.zip</file>
