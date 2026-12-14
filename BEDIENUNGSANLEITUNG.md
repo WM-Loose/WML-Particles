@@ -1,6 +1,6 @@
-# WML Particles 1.1.1 – Bedienungsanleitung
+# WML Particles 1.1.2 – Bedienungsanleitung
 
-Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.1.1**. Es enthält zwei eigenständig nutzbare Erweiterungen:
+Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.1.2**. Es enthält zwei eigenständig nutzbare Erweiterungen:
 
 - **WML Particles** – ein eigenständiges Joomla-Modul mit eigenen Partikel- und Hintergrundoptionen.
 - **System-WML-Particles** – ein System-Plugin, das die Partikelanimation auf normalen Joomla-Modulen aktiviert, wenn dort die CSS-Klasse `wml-particles` eingetragen ist.
@@ -9,7 +9,7 @@ Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.1.1**. Es enthält
 
 ## 1. Installation
 
-1. Lade das Paket **WML-Particles-1.1.1.zip** aus dem Bereich [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases) herunter.
+1. Lade das Paket **WML-Particles-1.1.2.zip** aus dem Bereich [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases) herunter.
 2. Öffne den Joomla-Administrator.
 3. Gehe zu **System → Installieren → Erweiterungen**.
 4. Lade die ZIP-Datei über **Paketdatei hochladen** hoch.
@@ -163,7 +163,7 @@ Wenn nur das System-Plugin deinstalliert wird, bleibt das eigenständige WML Par
 
 ## 7. Versionshinweis
 
-Diese Anleitung bezieht sich auf **WML Particles 1.1.1**. Die sichtbaren Bezeichnungen in Joomla lauten:
+Diese Anleitung bezieht sich auf **WML Particles 1.1.2**. Die sichtbaren Bezeichnungen in Joomla lauten:
 
 - **System-WML-Particles** – System-Plugin
 - **WML Particles** – Joomla-Modul
@@ -180,9 +180,9 @@ https://www.wm-loose.de
 
 # English
 
-# WML Particles 1.1.1 – User Guide
+# WML Particles 1.1.2 – User Guide
 
-This guide describes the **WML Particles 1.1.1** Joomla package. It contains two independently usable extensions:
+This guide describes the **WML Particles 1.1.2** Joomla package. It contains two independently usable extensions:
 
 - **WML Particles** – a standalone Joomla module with its own particle and background options.
 - **System-WML-Particles** – a system plugin that enables the particle animation on regular Joomla modules when the CSS class `wml-particles` is added to them.
@@ -191,7 +191,7 @@ This guide describes the **WML Particles 1.1.1** Joomla package. It contains two
 
 ## 1. Installation
 
-1. Download **WML-Particles-1.1.1.zip** from [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases).
+1. Download **WML-Particles-1.1.2.zip** from [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases).
 2. Sign in to the Joomla administrator.
 3. Open **System → Install → Extensions**.
 4. Upload the ZIP file using **Upload Package File**.
@@ -345,7 +345,7 @@ If only the system plugin is uninstalled, the standalone WML Particles module re
 
 ## 7. Version information
 
-This guide applies to **WML Particles 1.1.1**. The visible Joomla extension names are:
+This guide applies to **WML Particles 1.1.2**. The visible Joomla extension names are:
 
 - **System-WML-Particles** – system plugin
 - **WML Particles** – Joomla module
