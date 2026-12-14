@@ -9,7 +9,7 @@ Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.1.1**. Es enthält
 
 ## 1. Installation
 
-1. Lade das Paket **WML-Particles-1.0.zip** aus dem Bereich [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases) herunter.
+1. Lade das Paket **WML-Particles-1.1.1.zip** aus dem Bereich [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases) herunter.
 2. Öffne den Joomla-Administrator.
 3. Gehe zu **System → Installieren → Erweiterungen**.
 4. Lade die ZIP-Datei über **Paketdatei hochladen** hoch.
@@ -39,6 +39,15 @@ Die Klasse wird am jeweiligen Joomla-Modul eingetragen – nicht in Astroid und 
 4. Speichere die Einstellungen.
 
 Das Plugin stellt die gemeinsame Konfiguration für die damit markierten Joomla-Module bereit. Die Animation wird hinter dem vorhandenen Modulinhalt dargestellt. Der HTML-Inhalt des Moduls muss nicht kopiert oder umgebaut werden.
+
+### Darstellungsart: Standard oder Winter
+
+Auch im System-Plugin kannst du zwischen **Standard** und **Winter** wählen:
+
+- **Standard:** zeigt animierte Partikel mit Verbindungslinien.
+- **Winter:** zeigt fallende Schneeflocken ohne Verbindungslinien.
+
+Im Wintermodus werden die Einstellungen für Linienfarbe, Linien-Deckkraft und Linienstärke ausgeblendet. Beim Wechsel zurück zu Standard bleiben die zuvor gespeicherten Werte erhalten. Partikelanzahl, Farbe, Größe und Geschwindigkeit bleiben verfügbar. Eine Geschwindigkeit von **0** stoppt die Schneeflocken vollständig.
 
 ### Hintergrundtyp und Hintergrundfarbe
 
@@ -182,7 +191,7 @@ This guide describes the **WML Particles 1.1.1** Joomla package. It contains two
 
 ## 1. Installation
 
-1. Download **WML-Particles-1.0.zip** from [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases).
+1. Download **WML-Particles-1.1.1.zip** from [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases).
 2. Sign in to the Joomla administrator.
 3. Open **System → Install → Extensions**.
 4. Upload the ZIP file using **Upload Package File**.
@@ -212,6 +221,15 @@ Add the class to the individual Joomla module – not to Astroid and not to the 
 4. Save the settings.
 
 The plugin provides the shared configuration for regular Joomla modules carrying the class. The animation is rendered behind the existing module content. There is no need to copy or rebuild the module's HTML.
+
+### Display mode: Standard or Winter
+
+The system plugin also lets you choose between **Standard** and **Winter**:
+
+- **Standard:** displays animated particles with connecting lines.
+- **Winter:** displays falling snowflakes without connecting lines.
+
+In Winter mode, line color, line opacity and line width settings are hidden. Their previously saved values are retained when switching back to Standard. Particle count, color, size and speed remain available. A speed value of **0** stops the snowflakes completely.
 
 ### Background type and background color
 
