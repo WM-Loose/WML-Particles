@@ -1,5 +1,27 @@
 # WML Particles – Changelog / Änderungsprotokoll
 
+## Version 1.1.2 – 2026-12-14
+
+### English
+- The system plugin processes HTML responses only and preserves the original response if PCRE processing fails.
+- HTML comments and the contents of script, style, textarea and title elements are excluded from replacement.
+- Plugin CSS and JavaScript are loaded only when a matching Joomla module is present.
+- Interaction values are validated; Joomla Media metadata is cleaned from background image paths.
+- Duplicate escaping of the module class was removed and the copyright attribution was corrected to WM-Loose.
+- Installer minimum requirements are Joomla 5.0.0 and PHP 8.1.0.
+- Existing Standard and Winter modes, module/plugin functionality and settings are retained.
+
+### Deutsch
+- Das System-Plugin verarbeitet ausschließlich HTML-Antworten und erhält bei einem PCRE-Fehler die ursprüngliche Seitenausgabe.
+- HTML-Kommentare sowie Inhalte von Script-, Style-, Textarea- und Title-Elementen werden von der Ersetzung ausgenommen.
+- Plugin-CSS und JavaScript werden nur geladen, wenn ein passendes Joomla-Modul vorhanden ist.
+- Interaction-Werte werden geprüft; Joomla-Media-Metadaten werden aus Hintergrundbildpfaden bereinigt.
+- Doppelte Maskierung der Modulklasse wurde entfernt und die Copyright-Angabe auf WM-Loose korrigiert.
+- Mindestanforderungen des Installers: Joomla 5.0.0 und PHP 8.1.0.
+- Die vorhandenen Darstellungsarten Standard und Winter sowie Funktionen und Einstellungen von Modul und Plugin bleiben erhalten.
+
+---
+
 ## Version 1.1.1 – 2026-12-14
 
 ### English
