@@ -1,4 +1,4 @@
-# WML Particles 1.1.1
+# WML Particles 1.1.2
 
 **Interaktive Partikel- und Schneeflocken-Hintergründe für Joomla 5 und Joomla 6**
 
@@ -49,7 +49,7 @@ Das Modul **WML Particles** wird wie ein normales Joomla-Modul erstellt und eine
 
 1. Vollständiges Joomla-Backup erstellen.
 2. **System → Installieren → Erweiterungen** öffnen.
-3. `WML-Particles-1.1.1.zip` installieren.
+3. `WML-Particles-1.1.2.zip` installieren.
 4. Für die Plugin-Funktion `wml-particles` im Feld **Erweitert → Modulklasse** des gewünschten normalen Joomla-Moduls eintragen.
 
 ## Lizenz
