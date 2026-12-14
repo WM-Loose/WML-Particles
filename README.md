@@ -1,45 +1,57 @@
-WML Particles 1.0 – Joomla Extension
+# WML Particles 1.1.1
 
-WML Particles provides an interactive particle background for Joomla 5 and Joomla 6. The installation package contains two independently usable extensions:
+**Interactive particle and snowfall backgrounds for Joomla 5 and Joomla 6**
 
-1. **WML Particles (mod_wmparticles):** Standalone Joomla module for module positions. Its settings are configured directly in the module.
-2. **System-WML-Particles (plg_system_wmparticlessection):** Adds the particle animation to regular Joomla modules through a CSS class. Plugin settings are configured centrally in the plugin parameters.
+WML Particles bundles two independently usable Joomla extensions:
 
-## Unified CSS class
+- **WML Particles** – standalone Joomla module with its own particle and background options.
+- **System-WML-Particles** – system plugin that enables a particle background on regular Joomla modules when the CSS class `wml-particles` is added to the module.
 
-The CSS class for plugin integration is always `wml-particles`.
+## Display modes
 
-### Regular Joomla module
+Both extensions offer **Standard** and **Winter** modes.
 
-1. Open the Joomla module you want to enhance.
+- **Standard:** animated particles with connecting lines and the existing mouse interactions.
+- **Winter:** falling snowflakes without connecting lines. Particle count, color, size, speed, mobile particle count and background options remain available.
+
+In Winter mode, the unused line color, line opacity and line width settings are hidden. Their values are retained when switching back to Standard.
+
+A movement speed of **0** stops the animation completely. Low values from 1 to 10 provide finely graduated, slow movement.
+
+## Using the system plugin on regular Joomla modules
+
+1. Open the desired Joomla module under **Content → Site Modules**.
 2. Open the **Advanced** tab.
-3. Enter `wml-particles` in the **Module Class** field.
+3. Enter exactly `wml-particles` in the **Module Class** field.
 4. Save the module.
+5. Configure the display mode and particle settings under **System → Manage → Plugins → System-WML-Particles**.
 
-The particle animation is rendered behind the existing module content. The module HTML does not need to be changed. Configure the effect under **System → Plugins → System-WML-Particles**. When the background type is **Color**, the selected plugin background color is displayed behind the module content. With **Transparent**, the background remains transparent.
+Add the class directly to the Joomla module – not to Astroid sections or Astroid module positions. Astroid is not required. The existing module content remains unchanged and the particles are rendered behind it.
 
-Astroid is not required. Add the class to the individual regular Joomla module, not to an Astroid module position.
+With background type **Color**, the color selected in the plugin is used. With **Transparent**, the existing module/template background remains visible.
 
-## Standalone WML Particles module
+## Standalone module
 
-Create and publish the **WML Particles** module like any other Joomla module. Its settings – including background image, minimum height, layer and mouse interaction – are configured directly in the module. It does not require the `wml-particles` CSS class.
+Create **WML Particles** like a regular Joomla module and assign it to a module position. Configure the display mode, particles, background, minimum height, layer and mouse interaction directly in the module settings. The standalone module does not require the `wml-particles` class.
 
-## Independence
+## Features
 
-The system plugin contains its own copy of the full particle engine and required CSS. The plugin integration does not depend on files from the standalone module. The module and plugin can be used independently.
-
-## Mouse interaction
-
-Depending on the selected option, particles can be dragged while holding the left mouse button, connection lines can follow the pointer, or both effects can be enabled together.
+- Standard and Winter display modes
+- Particle/snowflake count and separate mobile count
+- Color, size and movement speed
+- Line color, opacity and width in Standard mode
+- Background color, transparency and – in the standalone module – background image
+- Mouse interaction and click-to-add particles (depending on display mode)
+- Respects the reduced-motion preference
+- Independent use of the module and plugin
 
 ## Installation
 
-1. Create a full Joomla backup before installation.
-2. Open **System → Install → Extensions** in Joomla.
-3. Install `WML-Particles-1.0.zip`.
-4. The package installs the Joomla module and the system plugin.
-5. For plugin integration, enter `wml-particles` in the **Module Class** field of the desired regular Joomla module.
+1. Create a full Joomla backup.
+2. Open **System → Install → Extensions**.
+3. Install `WML-Particles-1.1.1.zip`.
+4. To use the plugin feature, enter `wml-particles` in **Advanced → Module Class** on the desired regular Joomla module.
 
 ## License
 
-GNU General Public License version 2 or later (GPL-2.0-or-later).
+GPL-2.0-or-later. Developed by **WM-Loose – Webdesign & Medien**: https://www.wm-loose.de
