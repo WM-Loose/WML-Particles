@@ -53,13 +53,13 @@ Das Partikel-Canvas liegt hinter den Inhalten der Section. Links und Formularfel
 
 ## Installation
 
-Lade das gemeinsame Paket `pkg_wmparticles_1.0.0.zip` aus diesem Repository herunter.
+Das gemeinsame Installationspaket wird im Bereich **Releases** dieses Repositorys veröffentlicht: [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases).
 
-1. Im Joomla-Administrator anmelden.
-2. **System → Installieren → Erweiterungen** öffnen.
-3. `pkg_wmparticles_1.0.0.zip` hochladen und installieren.
-4. Das Paket installiert das WM Particles Modul und das WM Particles Section System-Plugin.
-5. Das Installationsskript des Pakets aktiviert das System-Plugin.
+1. Die [Releases-Seite](https://github.com/WM-Loose/WML-Particles/releases) öffnen.
+2. `pkg_wmparticles_1.0.0.zip` herunterladen.
+3. Im Joomla-Administrator **System → Installieren → Erweiterungen** öffnen.
+4. Das ZIP-Paket hochladen und installieren.
+5. Das Paket installiert das WM Particles Modul und das WM Particles Section System-Plugin. Das Installationsskript aktiviert das System-Plugin.
 
 Das Modul kann anschließend unter **Inhalt → Website-Module** erstellt und in einer geeigneten Modulposition veröffentlicht werden. Für die Astroid-Section-Funktion wird die CSS-Klasse `wm-particles` in die gewünschte Section eingetragen.
 
