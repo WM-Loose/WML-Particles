@@ -1,6 +1,6 @@
-# WML Particles 1.0 – Bedienungsanleitung
+# WML Particles 1.1.1 – Bedienungsanleitung
 
-Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.0**. Es enthält zwei eigenständig nutzbare Erweiterungen:
+Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.1.1**. Es enthält zwei eigenständig nutzbare Erweiterungen:
 
 - **WML Particles** – ein eigenständiges Joomla-Modul mit eigenen Partikel- und Hintergrundoptionen.
 - **System-WML-Particles** – ein System-Plugin, das die Partikelanimation auf normalen Joomla-Modulen aktiviert, wenn dort die CSS-Klasse `wml-particles` eingetragen ist.
@@ -66,6 +66,16 @@ Das eigenständige Modul **WML Particles** erzeugt selbst einen Partikelhintergr
 7. Setze den Status auf **Veröffentlicht** und speichere.
 
 ### Einstellungen des Moduls
+
+### Darstellungsart: Standard oder Winter
+
+In den Moduleinstellungen kannst du zwischen **Standard** und **Winter** wählen:
+
+- **Standard:** zeigt die gewohnte Partikelanimation mit Verbindungslinien.
+- **Winter:** zeigt fallende Schneeflocken ohne Verbindungslinien.
+
+Im Wintermodus werden die Einstellungen für Linienfarbe, Linien-Deckkraft und Linienstärke ausgeblendet. Beim Wechsel zurück zu Standard bleiben die zuvor gespeicherten Werte erhalten. Die Partikelanzahl, Farbe, Größe, Geschwindigkeit und mobile Partikelanzahl bleiben nutzbar. Eine Geschwindigkeit von **0** stoppt die Schneeflocken vollständig.
+
 
 | Einstellung | Bedeutung |
 |---|---|
@@ -144,13 +154,13 @@ Wenn nur das System-Plugin deinstalliert wird, bleibt das eigenständige WML Par
 
 ## 7. Versionshinweis
 
-Diese Anleitung bezieht sich auf **WML Particles 1.0** (Paketversion 1.0.0). Die sichtbaren Bezeichnungen in Joomla lauten:
+Diese Anleitung bezieht sich auf **WML Particles 1.1.1**. Die sichtbaren Bezeichnungen in Joomla lauten:
 
 - **System-WML-Particles** – System-Plugin
 - **WML Particles** – Joomla-Modul
 - **WML Particles** – Paket
 
-Die für die Plugin-Integration vorgesehene CSS-Klasse lautet einheitlich **`wml-particles`**.
+Die für die Plugin-Integration vorgesehene CSS-Klasse lautet einheitlich **`wml-particles`**. Beide Erweiterungen bieten die Darstellungsarten **Standard** und **Winter**.
 
 ---
 
@@ -161,9 +171,9 @@ https://www.wm-loose.de
 
 # English
 
-# WML Particles 1.0 – User Guide
+# WML Particles 1.1.1 – User Guide
 
-This guide describes the **WML Particles 1.0** Joomla package. It contains two independently usable extensions:
+This guide describes the **WML Particles 1.1.1** Joomla package. It contains two independently usable extensions:
 
 - **WML Particles** – a standalone Joomla module with its own particle and background options.
 - **System-WML-Particles** – a system plugin that enables the particle animation on regular Joomla modules when the CSS class `wml-particles` is added to them.
@@ -229,6 +239,16 @@ The standalone **WML Particles** module creates its own particle background in a
 7. Set the status to **Published** and save.
 
 ### Module settings
+
+### Display mode: Standard or Winter
+
+The module settings let you choose between **Standard** and **Winter**:
+
+- **Standard:** displays the familiar particle animation with connecting lines.
+- **Winter:** displays falling snowflakes without connecting lines.
+
+In Winter mode, line color, line opacity and line width settings are hidden. Their previously saved values are retained when switching back to Standard. Particle count, color, size, speed and mobile particle count remain available. A speed value of **0** stops the snowflakes completely.
+
 
 | Setting | Description |
 |---|---|
@@ -307,13 +327,13 @@ If only the system plugin is uninstalled, the standalone WML Particles module re
 
 ## 7. Version information
 
-This guide applies to **WML Particles 1.0** (package version 1.0.0). The visible Joomla extension names are:
+This guide applies to **WML Particles 1.1.1**. The visible Joomla extension names are:
 
 - **System-WML-Particles** – system plugin
 - **WML Particles** – Joomla module
 - **WML Particles** – package
 
-The CSS class for plugin integration is consistently **`wml-particles`**.
+The CSS class for plugin integration is consistently **`wml-particles`**. Both extensions provide **Standard** and **Winter** display modes.
 
 ---
 
