@@ -1,147 +1,130 @@
-# WML-Particles – Bedienungsanleitung
+# WML Particles 1.0 – Bedienungsanleitung
 
-Diese Anleitung beschreibt die Installation und Verwendung des gemeinsamen Joomla-Pakets mit dem **WM Particles Modul** und dem **WM Particles Section Plugin**.
+Diese Anleitung beschreibt das Joomla-Paket **WML Particles 1.0**. Es enthält zwei eigenständig nutzbare Erweiterungen:
 
-- Das Modul erzeugt einen Partikel-Hintergrund in einer Joomla-Modulposition.
-- Das System-Plugin erzeugt einen Partikel-Hintergrund in einer Astroid-Section.
-- Beide Erweiterungen werden gemeinsam installiert, aber getrennt konfiguriert.
+- **WML Particles** – ein eigenständiges Joomla-Modul mit eigenen Partikel- und Hintergrundoptionen.
+- **System-WML-Particles** – ein System-Plugin, das die Partikelanimation auf normalen Joomla-Modulen aktiviert, wenn dort die CSS-Klasse `wml-particles` eingetragen ist.
+
+**Wichtig:** Für die Plugin-Funktion wird die Klasse direkt im jeweiligen Joomla-Modul eingetragen. Eine Eintragung in Astroid-Sections oder Astroid-Modulpositionen ist nicht erforderlich. Astroid ist keine Voraussetzung.
 
 ## 1. Installation
 
-1. Lade die aktuelle ZIP-Datei im Bereich [Releases](https://github.com/WM-Loose/WML-Particles/releases) herunter. Für Version 1.0.0 lautet der Dateiname `pkg_wmparticles_1.0.0.zip`.
+1. Lade das Paket **WML-Particles-1.0.zip** aus dem Bereich [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases) herunter.
 2. Öffne den Joomla-Administrator.
 3. Gehe zu **System → Installieren → Erweiterungen**.
-4. Wähle im Bereich **Paketdatei hochladen** die heruntergeladene ZIP-Datei aus oder ziehe sie in den Upload-Bereich.
-5. Warte, bis Joomla die erfolgreiche Installation meldet.
+4. Lade die ZIP-Datei über **Paketdatei hochladen** hoch.
+5. Warte auf die Erfolgsmeldung von Joomla.
 
-Das Paket installiert das Modul und das System-Plugin. Das Installationsskript aktiviert das System-Plugin automatisch. Die beiden Erweiterungen behalten ihre eigenen Einstellungsbereiche.
+Das Paket installiert das Modul **WML Particles** und das System-Plugin **System-WML-Particles**. Das Installationsskript aktiviert das System-Plugin. Beide Erweiterungen können unabhängig voneinander verwendet und konfiguriert werden.
 
-Weitere Informationen zum Joomla-Installationsablauf: [Joomla-Benutzerhandbuch – Erweiterung installieren](https://guide.joomla.org/de/admin-seiten-referenzen/erweiterungen-de-de/erweiterungen-installieren).
+## 2. System-Plugin auf normalen Joomla-Modulen verwenden
 
-## 2. WM Particles Modul verwenden
+Mit dem System-Plugin lässt sich ein Partikelhintergrund hinter dem Inhalt eines vorhandenen Joomla-Moduls anzeigen. Der vorhandene Modulinhalt – beispielsweise Text, Bilder, Links, Buttons oder HTML – muss dafür nicht verändert werden.
 
-Das Modul eignet sich für Partikel-Hintergründe in regulären Joomla-Modulpositionen, beispielsweise in einem Header-, Hero- oder Inhaltsbereich.
+### CSS-Klasse eintragen
+
+1. Öffne **Inhalt → Website-Module**.
+2. Bearbeite das gewünschte vorhandene Joomla-Modul.
+3. Öffne den Reiter **Erweitert**.
+4. Trage im Feld **Modulklasse** exakt diese CSS-Klasse ein: `wml-particles`.
+5. Speichere das Modul.
+
+Die Klasse wird am jeweiligen Joomla-Modul eingetragen – nicht in Astroid und nicht an der Modulposition. Sie kann bei jedem normalen Joomla-Modul verwendet werden, dessen Hintergrund mit Partikeln ergänzt werden soll.
+
+### Plugin-Einstellungen öffnen
+
+1. Öffne **System → Verwalten → Plugins**.
+2. Suche nach **System-WML-Particles**.
+3. Öffne das Plugin und passe die Partikeleinstellungen an.
+4. Speichere die Einstellungen.
+
+Das Plugin stellt die gemeinsame Konfiguration für die damit markierten Joomla-Module bereit. Die Animation wird hinter dem vorhandenen Modulinhalt dargestellt. Der HTML-Inhalt des Moduls muss nicht kopiert oder umgebaut werden.
+
+### Hintergrundtyp und Hintergrundfarbe
+
+- **Farbe:** Die im Plugin ausgewählte Hintergrundfarbe wird als Hintergrund der Partikelfläche hinter dem Modulinhalt verwendet.
+- **Transparent:** Das Plugin setzt keinen eigenen farbigen Hintergrund; der vorhandene Modul-/Template-Hintergrund bleibt sichtbar.
+
+Für diese Funktion muss keine zusätzliche Hintergrundfarbe in Astroid eingetragen werden. Die Plugin-Integration funktioniert unabhängig von Astroid.
+
+### Mausinteraktion
+
+Die Mausinteraktion wird in den Plugin-Einstellungen festgelegt. Je nach Auswahl können Partikel bei gedrückter linker Maustaste gezogen werden, Verbindungslinien zum Mauszeiger erscheinen oder beide Effekte kombiniert werden. Bei deaktivierter Mausinteraktion reagiert die Animation nicht auf den Mauszeiger.
+
+## 3. Eigenständiges WML Particles Modul verwenden
+
+Das eigenständige Modul **WML Particles** erzeugt selbst einen Partikelhintergrund in einer Joomla-Modulposition. Es wird unabhängig vom System-Plugin verwendet.
 
 ### Modul anlegen
 
 1. Öffne **Inhalt → Website-Module**.
 2. Klicke auf **Neu**.
-3. Wähle den Modultyp **WM Particles**.
-4. Vergib einen Titel und wähle eine passende Modulposition.
-5. Stelle die gewünschten Partikeloptionen ein.
-6. Lege die Menüzuweisung fest, damit das Modul auf den gewünschten Seiten angezeigt wird.
+3. Wähle den Modultyp **WML Particles**.
+4. Vergib einen Titel und wähle eine Modulposition.
+5. Konfiguriere die gewünschten Partikel- und Hintergrundoptionen.
+6. Lege die Menüzuweisung fest.
 7. Setze den Status auf **Veröffentlicht** und speichere.
-
-Die genaue Bezeichnung einzelner Menüpunkte kann je nach Joomla-Version und Administrator-Menü leicht abweichen.
 
 ### Einstellungen des Moduls
 
 | Einstellung | Bedeutung |
 |---|---|
-| Partikelanzahl | Anzahl der Partikel. Voreinstellung: 65; zulässiger Bereich: 10–180. |
+| Partikelanzahl | Anzahl der Partikel. |
 | Partikelfarbe | Farbe der einzelnen Partikel. |
 | Linienfarbe | Farbe der Verbindungslinien zwischen Partikeln. |
-| Linien-Deckkraft | Transparenz der Verbindungslinien von 0 bis 1. |
-| Linienstärke | Stärke der Verbindungslinien in Pixeln. |
-| Maximale Partikelgröße | Obergrenze der Partikelgröße. |
-| Bewegungsgeschwindigkeit | Geschwindigkeit der Partikelbewegung. Der Wert 0 stoppt die Bewegung. |
-| Verbindungsabstand | Maximaler Abstand, bei dem Partikel durch Linien verbunden werden. |
-| Mindesthöhe | Mindesthöhe des Modulbereichs in Pixeln. |
-| Hintergrundtyp | Legt fest, ob der Modulhintergrund eine Farbe, ein Bild oder transparent sein soll. |
-| Hintergrundfarbe | Bei Hintergrundtyp „Farbe“: dunkler Hintergrund, weißer Hintergrund oder eigene Farbe. |
-| Eigene Hintergrundfarbe | Frei wählbare Farbe, wenn „Eigene Farbe“ ausgewählt ist. |
-| Hintergrundbild | Bildauswahl aus dem Joomla-Verzeichnis `images`. Wird nur beim Hintergrundtyp „Bild aus dem Images-Ordner“ angezeigt. |
-| Bildgröße | `Cover` füllt die Fläche; `Contain` zeigt das ganze Bild; `Auto` verwendet die Originalgröße. |
-| Bildposition | Positioniert das Hintergrundbild, z. B. mittig, oben, unten, links oder rechts. |
-| Mausinteraktion | `Ziehen`: Partikel mit gedrückter Maustaste bewegen. `Grab`: Verbindungslinien zum Mauszeiger anzeigen. `Beides`: beide Effekte. `Keine`: Mausinteraktion ausschalten. |
-| Beim Klicken Partikel hinzufügen | Fügt bei einem Klick zusätzliche Partikel hinzu, wenn aktiviert. |
-| Ebene | `Im Modul`: Canvas liegt über dem Modulhintergrund. `Hinter Modulinhalt`: Canvas wird hinter dem Modulinhalt angeordnet. Das Verhalten hängt auch vom umgebenden Layout und dessen CSS ab. |
-| Partikelanzahl auf Mobilgeräten | Separate Partikelanzahl für schmale/mobile Ansichten. Voreinstellung: 30. |
-| Animation bei „Bewegung reduzieren“ deaktivieren | Berücksichtigt die entsprechende Betriebssystem-/Browser-Einstellung, wenn aktiviert. |
-| Zusätzliche CSS-Klasse | Optionaler eigener CSS-Klassenname für das Modul. |
-
-### Hinweise zur Gestaltung
-
-- Wähle eine Partikelfarbe und Linienfarbe, die sich deutlich genug vom Hintergrund abheben.
-- Eine höhere Partikelanzahl und ein größerer Verbindungsabstand können die Darstellung dichter machen.
-- Für mobile Ansichten ist eine geringere Partikelanzahl oft sinnvoll.
-- Bei einem eigenen Hintergrundbild sollte der Kontrast geprüft werden, damit Partikel und Linien sichtbar bleiben.
-- Die Mindesthöhe bestimmt die Untergrenze des Modulbereichs. Die tatsächliche Darstellung wird zusätzlich durch Modulposition und Template-Layout beeinflusst.
-
-## 3. WM Particles Section Plugin mit Astroid verwenden
-
-Das System-Plugin ist für Sections des **Astroid Template Frameworks** vorgesehen. Es kann einen Partikel-Hintergrund in einer ausgewählten Section darstellen, ohne Astroid-Core-Dateien zu verändern.
-
-### Partikel-Hintergrund einer Section zuweisen
-
-1. Öffne das Astroid-Template-Layout.
-2. Bearbeite die gewünschte Section.
-3. Suche das Feld für die benutzerdefinierte CSS-Klasse.
-4. Trage exakt diese Klasse ein: `wm-particles`
-5. Speichere das Template-Layout.
-
-Das Plugin erkennt die CSS-Klasse und fügt den Partikel-Hintergrund in dieser Section ein.
-
-### Plugin-Einstellungen öffnen
-
-1. Öffne im Joomla-Administrator **System → Plugins** bzw. **System → Verwalten → Plugins**.
-2. Suche nach **System – WM Particles Section**.
-3. Öffne das Plugin und passe die Partikeleinstellungen an.
-4. Speichere die Einstellungen.
-
-Das Plugin wird durch die Paketinstallation automatisch aktiviert. Falls es deaktiviert wurde, muss es in der Plugin-Verwaltung wieder aktiviert werden.
-
-### Einstellungen des Section-Plugins
-
-| Einstellung | Bedeutung |
-|---|---|
-| Partikelanzahl | Anzahl der Partikel. Voreinstellung: 65; zulässiger Bereich: 10–180. |
-| Partikelfarbe | Farbe der Partikel. |
-| Linienfarbe | Farbe der Verbindungslinien. |
-| Linien-Deckkraft | Transparenz der Verbindungslinien von 0 bis 1. |
+| Linien-Deckkraft | Transparenz der Verbindungslinien. |
 | Linienstärke | Stärke der Verbindungslinien in Pixeln. |
 | Maximale Partikelgröße | Obergrenze der Partikelgröße. |
 | Bewegungsgeschwindigkeit | Geschwindigkeit der Partikelbewegung. |
-| Verbindungsabstand | Maximaler Abstand, bei dem Partikel verbunden werden. |
-| Hintergrundtyp | Transparenter Hintergrund oder farbiger Hintergrund. |
-| Hintergrundfarbe | Bei Auswahl „Farbe“: dunkel, weiß oder eigene Farbe. |
-| Mausinteraktion | Partikel ziehen, Grab-Linien, beide Effekte oder keine Mausinteraktion. Beim Ziehen ist die Interaktion auf den Section-Hintergrund beschränkt. |
-| Beim Klicken Partikel hinzufügen | Fügt bei aktiviertem Wert zusätzliche Partikel hinzu. |
-| Partikelanzahl auf Mobilgeräten | Separate Partikelanzahl für mobile Ansichten. Voreinstellung: 30. |
-| Animation bei „Bewegung reduzieren“ deaktivieren | Berücksichtigt die entsprechende Betriebssystem-/Browser-Einstellung, wenn aktiviert. |
+| Verbindungsabstand | Maximaler Abstand, bei dem Partikel durch Linien verbunden werden. |
+| Mindesthöhe | Mindesthöhe des Modulbereichs in Pixeln. |
+| Hintergrundtyp | Legt fest, ob der Modulhintergrund eine Farbe, ein Bild oder transparent sein soll. |
+| Hintergrundfarbe | Farbe des Modulhintergrunds, abhängig vom gewählten Hintergrundtyp. |
+| Hintergrundbild | Bildauswahl aus dem Joomla-Verzeichnis `images`. |
+| Bildgröße und Bildposition | Bestimmen die Darstellung und Position des Hintergrundbildes. |
+| Mausinteraktion | Partikel ziehen, Grab-Linien, beide Effekte oder keine Mausinteraktion. |
+| Beim Klicken Partikel hinzufügen | Fügt bei einem Klick zusätzliche Partikel hinzu, wenn aktiviert. |
+| Ebene | Bestimmt die Canvas-Ebene innerhalb des Moduls. |
+| Partikelanzahl auf Mobilgeräten | Separate Partikelanzahl für schmale/mobile Ansichten. |
+| Bewegung reduzieren | Ermöglicht die Berücksichtigung der Betriebssystem-/Browser-Einstellung für reduzierte Bewegung. |
 
-**Hintergrundbilder:** Das Plugin bietet keine eigene Bildauswahl. Ein Hintergrundbild für die Section wird weiterhin in den Astroid-Section-Einstellungen festgelegt. Der Partikel-Hintergrund kann transparent bleiben, sodass der Astroid-Hintergrund sichtbar ist.
+Die verfügbaren Optionen und ihre Bezeichnungen werden in den Modulparametern angezeigt.
 
-Das Canvas liegt hinter dem Inhalt der Section. Links und Formularfelder sollen weiterhin bedienbar bleiben.
+## 4. Modul und Plugin unabhängig verwenden
 
-## 4. Modul oder Section-Plugin – was soll ich verwenden?
+Die beiden Erweiterungen erfüllen unterschiedliche Aufgaben:
 
-| Anwendungsfall | Geeignete Erweiterung |
+| Anwendungsfall | Erweiterung |
 |---|---|
-| Partikel in einer Joomla-Modulposition | WM Particles Modul |
-| Partikel direkt in einer Astroid-Section | WM Particles Section Plugin |
-| Hintergrundbild direkt im Partikel-Modul auswählen | WM Particles Modul |
-| Astroid-Section-Hintergrundbild weiter über Astroid verwalten | WM Particles Section Plugin |
+| Partikelhintergrund in einem vorhandenen normalen Joomla-Modul | System-WML-Particles Plugin mit Modulklasse `wml-particles` |
+| Eigenständiges Partikelmodul in einer Joomla-Modulposition | WML Particles Modul |
+| Plugin-Hintergrundfarbe für ein vorhandenes Modul | System-WML-Particles Plugin |
+| Eigenes Hintergrundbild und eigene Partikeleinstellungen eines Partikelmoduls | WML Particles Modul |
 
-Beide Erweiterungen können auf derselben Website verwendet werden. Achte darauf, nicht versehentlich mehrere Partikel-Hintergründe übereinander in derselben sichtbaren Fläche zu platzieren.
+Beide Erweiterungen können auf derselben Website gleichzeitig verwendet werden. Achte darauf, nicht versehentlich mehrere Partikelhintergründe übereinander in derselben sichtbaren Fläche zu platzieren.
 
 ## 5. Fehlerbehebung
 
-**Ich sehe keine Partikel im Modul.**
+**Im normalen Joomla-Modul erscheinen keine Partikel.**
+- Prüfe, ob das Plugin **System-WML-Particles** aktiviert ist.
+- Prüfe, ob im Feld **Erweitert → Modulklasse** exakt `wml-particles` eingetragen ist.
+- Prüfe, ob das Modul veröffentlicht ist und auf der aktuellen Seite angezeigt wird.
+- Prüfe die Partikel- und Linienfarben sowie die Plugin-Einstellungen.
+- Leere gegebenenfalls den Joomla-, Template- oder Browser-Cache.
+
+**Die Plugin-Hintergrundfarbe erscheint nicht.**
+- Prüfe, ob im Plugin als Hintergrundtyp **Farbe** ausgewählt ist.
+- Prüfe, ob eine gewünschte Farbe eingestellt und gespeichert wurde.
+- Bei **Transparent** wird absichtlich keine Plugin-Hintergrundfarbe gesetzt.
+
+**Die Animation reagiert nicht auf die Maus.**
+- Prüfe die Einstellung **Mausinteraktion** im System-Plugin.
+- Stelle sicher, dass eine Interaktionsart aktiviert ist. Für das Ziehen von Partikeln muss die linke Maustaste gedrückt gehalten werden.
+
+**Das eigenständige Modul zeigt keine Partikel.**
 - Prüfe, ob das Modul veröffentlicht ist.
 - Prüfe die Menüzuweisung und die gewählte Modulposition.
-- Prüfe, ob die Partikel- und Linienfarben auf dem Hintergrund sichtbar sind.
-- Prüfe, ob die Mindesthöhe und die umgebenden Layout-Einstellungen ausreichend Platz lassen.
-
-**Ich sehe keine Partikel in der Astroid-Section.**
-- Prüfe, ob das Plugin **System – WM Particles Section** aktiviert ist.
-- Prüfe, ob in der gewünschten Section exakt die CSS-Klasse `wm-particles` eingetragen ist.
-- Speichere das Astroid-Layout und lade die Seite neu.
-- Prüfe, ob die Section eine sichtbare Höhe besitzt und ob die Partikelfarben erkennbar sind.
-
-**Die Darstellung sieht auf Mobilgeräten anders aus.**
-- Das Modul und das Plugin besitzen eine eigene Einstellung für die Partikelanzahl auf Mobilgeräten.
-- Prüfe außerdem die responsive Darstellung der Modulposition bzw. Astroid-Section.
+- Prüfe die Partikel- und Linienfarben, die Mindesthöhe und die Hintergrundoptionen.
 
 **Änderungen werden nicht angezeigt.**
 - Speichere die Modul- oder Plugin-Einstellungen.
@@ -149,24 +132,25 @@ Beide Erweiterungen können auf derselben Website verwendet werden. Achte darauf
 
 ## 6. Deinstallation
 
-Wenn WML-Particles nicht mehr benötigt wird:
+Wenn WML Particles nicht mehr benötigt wird:
 
 1. Erstelle vorsichtshalber eine aktuelle Datensicherung.
 2. Öffne **System → Verwalten → Erweiterungen**.
-3. Suche das Paket **WM Particles**.
-4. Wähle das Paket aus und nutze **Deinstallieren**.
-5. Prüfe anschließend in der Erweiterungsverwaltung, ob Modul und Plugin ebenfalls entfernt wurden.
+3. Suche das Paket **WML Particles**.
+4. Wähle den Paketeintrag aus und nutze **Deinstallieren**.
+5. Prüfe anschließend, ob Modul und Plugin ebenfalls entfernt wurden.
 
-Die Deinstallation entfernt die Erweiterungen. Vorhandene Modul- oder Template-Konfigurationen sollten anschließend kontrolliert werden.
+Wenn nur das System-Plugin deinstalliert wird, bleibt das eigenständige WML Particles Modul installiert. Wird nur das Modul deinstalliert, bleibt das System-Plugin installiert. Bei der Paket-Deinstallation sollte anschließend geprüft werden, ob beide Paketbestandteile entfernt wurden.
 
 ## 7. Versionshinweis
 
-Diese Anleitung bezieht sich auf WML-Particles Paketversion **1.0.0** mit:
+Diese Anleitung bezieht sich auf **WML Particles 1.0** (Paketversion 1.0.0). Die sichtbaren Bezeichnungen in Joomla lauten:
 
-- WM Particles Modul **1.0.0**
-- WM Particles Section Plugin **0.2.5**
+- **System-WML-Particles** – System-Plugin
+- **WML Particles** – Joomla-Modul
+- **WML Particles** – Paket
 
-Die Bezeichnungen und Einstellmöglichkeiten in späteren Versionen können sich ändern.
+Die für die Plugin-Integration vorgesehene CSS-Klasse lautet einheitlich **`wml-particles`**.
 
 ---
 
@@ -177,150 +161,133 @@ https://www.wm-loose.de
 
 # English
 
-# WML-Particles – User Guide
+# WML Particles 1.0 – User Guide
 
-This guide explains how to install and use the combined Joomla package containing the **WM Particles Module** and the **WM Particles Section Plugin**.
+This guide describes the **WML Particles 1.0** Joomla package. It contains two independently usable extensions:
 
-- The module creates a particle background in a Joomla module position.
-- The system plugin creates a particle background in an Astroid section.
-- Both extensions are installed together but configured separately.
+- **WML Particles** – a standalone Joomla module with its own particle and background options.
+- **System-WML-Particles** – a system plugin that enables the particle animation on regular Joomla modules when the CSS class `wml-particles` is added to them.
+
+**Important:** For the plugin feature, add the class directly to the individual Joomla module. You do not need to add it to Astroid sections or Astroid module positions. Astroid is not required.
 
 ## 1. Installation
 
-1. Download the latest ZIP file from the [Releases](https://github.com/WM-Loose/WML-Particles/releases) page. For version 1.0.0, the file is named `pkg_wmparticles_1.0.0.zip`.
+1. Download **WML-Particles-1.0.zip** from [GitHub Releases](https://github.com/WM-Loose/WML-Particles/releases).
 2. Sign in to the Joomla administrator.
 3. Open **System → Install → Extensions**.
-4. In **Upload Package File**, select the downloaded ZIP file or drag it into the upload area.
-5. Wait for Joomla to report that the installation was successful.
+4. Upload the ZIP file using **Upload Package File**.
+5. Wait for Joomla to confirm successful installation.
 
-The package installs the module and the system plugin. The package installation script enables the system plugin automatically. The two extensions retain their own settings screens.
+The package installs the **WML Particles** module and the **System-WML-Particles** system plugin. The installation script enables the system plugin. Both extensions can be used and configured independently.
 
-For Joomla's general installation procedure, see the [Joomla User Guide – Installing an Extension](https://guide.joomla.org/user-guide/extensions/extensions-installing-an-extension).
+## 2. Using the system plugin on regular Joomla modules
 
-## 2. Using the WM Particles Module
+The system plugin adds a particle background behind the content of an existing Joomla module. You do not need to change the module's existing content, such as text, images, links, buttons or HTML.
 
-Use the module to add particle backgrounds to regular Joomla module positions, for example in a header, hero area or content section.
+### Add the CSS class
+
+1. Open **Content → Site Modules**.
+2. Edit the existing Joomla module you want to enhance.
+3. Open the **Advanced** tab.
+4. Enter this exact CSS class in the **Module Class** field: `wml-particles`.
+5. Save the module.
+
+Add the class to the individual Joomla module – not to Astroid and not to the module position. It can be used on regular Joomla modules whose background should be enhanced with particles.
+
+### Open the plugin settings
+
+1. Open **System → Manage → Plugins**.
+2. Search for **System-WML-Particles**.
+3. Open the plugin and adjust the particle settings.
+4. Save the settings.
+
+The plugin provides the shared configuration for regular Joomla modules carrying the class. The animation is rendered behind the existing module content. There is no need to copy or rebuild the module's HTML.
+
+### Background type and background color
+
+- **Color:** The background color selected in the plugin is used behind the module content in the particle area.
+- **Transparent:** The plugin does not apply its own solid background; the existing module/template background remains visible.
+
+You do not need to set an additional background color in Astroid. The plugin integration works independently of Astroid.
+
+### Mouse interaction
+
+Mouse interaction is configured in the plugin settings. Depending on the selected option, particles can be dragged while holding the left mouse button, lines can be drawn to the pointer, or both effects can be combined. If mouse interaction is disabled, the animation does not respond to the pointer.
+
+## 3. Using the standalone WML Particles module
+
+The standalone **WML Particles** module creates its own particle background in a Joomla module position. It is used independently of the system plugin.
 
 ### Create the module
 
 1. Open **Content → Site Modules**.
 2. Click **New**.
-3. Select the **WM Particles** module type.
-4. Enter a title and select a suitable module position.
-5. Configure the particle options.
-6. Set the menu assignment to determine which pages display the module.
+3. Select the **WML Particles** module type.
+4. Enter a title and select a module position.
+5. Configure the desired particle and background options.
+6. Set the menu assignment.
 7. Set the status to **Published** and save.
-
-Exact menu labels may vary slightly depending on the Joomla version and administrator menu.
 
 ### Module settings
 
 | Setting | Description |
 |---|---|
-| Particle count | Number of particles. Default: 65; allowed range: 10–180. |
+| Particle count | Number of particles. |
 | Particle color | Color of individual particles. |
 | Line color | Color of the lines connecting particles. |
-| Line opacity | Opacity of connecting lines, from 0 to 1. |
-| Line width | Width of connecting lines in pixels. |
-| Maximum particle size | Upper limit for particle size. |
-| Movement speed | Particle movement speed. A value of 0 stops movement. |
-| Link distance | Maximum distance at which particles are connected. |
-| Minimum height | Minimum height of the module area in pixels. |
-| Background type | Choose a color, an image, or a transparent module background. |
-| Background color | For the color background type: dark, white, or custom color. |
-| Custom background color | Select a custom color when the custom option is chosen. |
-| Background image | Select an image from Joomla's `images` directory. Only shown for the image background type. |
-| Image size | `Cover` fills the area; `Contain` shows the entire image; `Auto` uses the original size. |
-| Image position | Positions the background image, for example center, top, bottom, left or right. |
-| Mouse interaction | `Drag`: move particles while holding the mouse button. `Grab`: draw lines to the pointer. `Both`: enable both effects. `None`: disable mouse interaction. |
-| Add particles on click | Adds extra particles when clicked, if enabled. |
-| Layer | `Inside module`: canvas is placed above the module background. `Behind module content`: canvas is placed behind the module content. The final result also depends on the surrounding layout and its CSS. |
-| Particle count on mobile devices | Separate particle count for narrow/mobile views. Default: 30. |
-| Disable animation when reduced motion is enabled | Respects the operating system/browser reduced-motion preference when enabled. |
-| Additional CSS class | Optional custom CSS class for the module. |
-
-### Design tips
-
-- Choose particle and line colors that are sufficiently visible against the background.
-- A higher particle count and a larger link distance can create a denser appearance.
-- A lower particle count is often useful on mobile devices.
-- Check contrast when using a custom background image.
-- The minimum height sets the lower limit of the module area. The actual appearance is also affected by the module position and template layout.
-
-## 3. Using the WM Particles Section Plugin with Astroid
-
-The system plugin is intended for sections in the **Astroid Template Framework**. It adds a particle background to a selected section without modifying Astroid core files.
-
-### Assign a particle background to a section
-
-1. Open the Astroid template layout.
-2. Edit the desired section.
-3. Find the custom CSS class field.
-4. Enter this exact class: `wm-particles`.
-5. Save the template layout.
-
-The plugin detects the CSS class and adds the particle background to that section.
-
-### Open the plugin settings
-
-1. In the Joomla administrator, open **System → Plugins** or **System → Manage → Plugins**.
-2. Search for **System – WM Particles Section**.
-3. Open the plugin and adjust the particle settings.
-4. Save the settings.
-
-The plugin is enabled automatically by the package installation. If it has been disabled, enable it again in the Plugin Manager.
-
-### Section plugin settings
-
-| Setting | Description |
-|---|---|
-| Particle count | Number of particles. Default: 65; allowed range: 10–180. |
-| Particle color | Color of the particles. |
-| Line color | Color of connecting lines. |
-| Line opacity | Opacity of connecting lines, from 0 to 1. |
+| Line opacity | Opacity of connecting lines. |
 | Line width | Width of connecting lines in pixels. |
 | Maximum particle size | Upper limit for particle size. |
 | Movement speed | Particle movement speed. |
 | Link distance | Maximum distance at which particles are connected. |
-| Background type | Transparent or colored background. |
-| Background color | When color is selected: dark, white or custom color. |
-| Mouse interaction | Drag particles, Grab lines, both effects, or no mouse interaction. Dragging is limited to the section background. |
-| Add particles on click | Adds extra particles when enabled and clicked. |
-| Particle count on mobile devices | Separate particle count for mobile views. Default: 30. |
-| Disable animation when reduced motion is enabled | Respects the operating system/browser reduced-motion preference when enabled. |
+| Minimum height | Minimum height of the module area in pixels. |
+| Background type | Choose a color, an image, or a transparent module background. |
+| Background color | Module background color, depending on the selected background type. |
+| Background image | Select an image from Joomla's `images` directory. |
+| Image size and position | Control the display and position of the background image. |
+| Mouse interaction | Drag particles, Grab lines, both effects, or no mouse interaction. |
+| Add particles on click | Adds extra particles when clicked, if enabled. |
+| Layer | Determines the canvas layer within the module. |
+| Particle count on mobile devices | Separate particle count for narrow/mobile views. |
+| Reduced motion | Allows the operating system/browser reduced-motion preference to be respected. |
 
-**Background images:** The plugin does not provide its own image selector. A section background image is still configured in the Astroid section settings. The particle background can remain transparent so that the Astroid background remains visible.
+The available options and their labels are shown in the module parameters.
 
-The canvas is placed behind the section content. Links and form controls should remain interactive.
+## 4. Using the module and plugin independently
 
-## 4. Module or Section Plugin – Which Should I Use?
+The two extensions serve different purposes:
 
 | Use case | Extension |
 |---|---|
-| Particles in a Joomla module position | WM Particles Module |
-| Particles directly in an Astroid section | WM Particles Section Plugin |
-| Select a background image in the particle module | WM Particles Module |
-| Continue managing an Astroid section background image in Astroid | WM Particles Section Plugin |
+| Particle background on an existing regular Joomla module | System-WML-Particles plugin with the module class `wml-particles` |
+| Standalone particle module in a Joomla module position | WML Particles module |
+| Plugin background color for an existing module | System-WML-Particles plugin |
+| Custom background image and individual particle settings for a particle module | WML Particles module |
 
-Both extensions can be used on the same website. Avoid placing multiple particle backgrounds on top of each other in the same visible area unintentionally.
+Both extensions can be used on the same website at the same time. Avoid unintentionally placing multiple particle backgrounds on top of each other in the same visible area.
 
 ## 5. Troubleshooting
 
-**No particles are visible in the module.**
+**No particles appear on the regular Joomla module.**
+- Check that **System-WML-Particles** is enabled.
+- Check that the exact class `wml-particles` is entered in **Advanced → Module Class**.
+- Check that the module is published and displayed on the current page.
+- Check the particle and line colors and the plugin settings.
+- If necessary, clear the Joomla, template or browser cache.
+
+**The plugin background color does not appear.**
+- Check that **Color** is selected as the background type in the plugin.
+- Check that the desired color has been selected and saved.
+- With **Transparent**, no plugin background color is intentionally applied.
+
+**The animation does not respond to the mouse.**
+- Check the **Mouse interaction** setting in the system plugin.
+- Make sure an interaction mode is enabled. To drag particles, hold down the left mouse button.
+
+**The standalone module does not show particles.**
 - Check that the module is published.
 - Check the menu assignment and selected module position.
-- Check that particle and line colors are visible against the background.
-- Check that the minimum height and surrounding layout provide enough space.
-
-**No particles are visible in the Astroid section.**
-- Check that **System – WM Particles Section** is enabled.
-- Check that the exact CSS class `wm-particles` is assigned to the desired section.
-- Save the Astroid layout and reload the page.
-- Check that the section has visible height and that the particle colors can be seen.
-
-**The display looks different on mobile devices.**
-- The module and plugin each have a separate particle count setting for mobile devices.
-- Also check the responsive layout of the module position or Astroid section.
+- Check the particle and line colors, minimum height and background options.
 
 **Changes are not visible.**
 - Save the module or plugin settings.
@@ -328,24 +295,25 @@ Both extensions can be used on the same website. Avoid placing multiple particle
 
 ## 6. Uninstallation
 
-If WML-Particles is no longer required:
+If WML Particles is no longer required:
 
 1. Create a current backup as a precaution.
 2. Open **System → Manage → Extensions**.
-3. Search for the **WM Particles** package.
-4. Select the package and choose **Uninstall**.
-5. Check the Extensions Manager to confirm that the module and plugin have also been removed.
+3. Search for the **WML Particles** package.
+4. Select the package entry and choose **Uninstall**.
+5. Check whether the module and plugin have also been removed.
 
-After uninstallation, review any existing module or template configuration.
+If only the system plugin is uninstalled, the standalone WML Particles module remains installed. If only the module is uninstalled, the system plugin remains installed. After uninstalling the package, verify that both package components have been removed.
 
 ## 7. Version information
 
-This guide applies to WML-Particles package version **1.0.0**, containing:
+This guide applies to **WML Particles 1.0** (package version 1.0.0). The visible Joomla extension names are:
 
-- WM Particles Module **1.0.0**
-- WM Particles Section Plugin **0.2.5**
+- **System-WML-Particles** – system plugin
+- **WML Particles** – Joomla module
+- **WML Particles** – package
 
-Labels and available settings may change in later versions.
+The CSS class for plugin integration is consistently **`wml-particles`**.
 
 ---
 
