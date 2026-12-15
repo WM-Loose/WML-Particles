@@ -1,21 +1,13 @@
-# Changelog – WML Particles
+# Änderungsprotokoll – WML Particles
+
+## Version 2.0.0 – 14.12.2026
+- Versionsnummer des Pakets, des Joomla-Moduls und des System-Plugins auf 2.0.0 angehoben.
+- Funktionen und Verhalten aus Version 1.1.2 unverändert übernommen.
+- Deinstallation verbessert: Das Paket-Installationsskript entfernt nach der Deinstallation ausschließlich die beiden WML-Particles-Medienverzeichnisse:
+  - `media/plg_system_wmparticlessection`
+  - `media/mod_wmparticles`
+- Keine Änderungen an anderen Joomla-Dateien, Medienverzeichnissen oder Erweiterungen.
+- Mindestanforderungen bleiben Joomla 5 und 6 sowie PHP 8.1.
 
 ## Version 1.1.2
-
-### Verbesserungen und Fehlerkorrekturen
-- System-Plugin verarbeitet ausschließlich HTML-Antworten.
-- Bei einem PCRE-Fehler bleibt die ursprüngliche Seitenausgabe erhalten.
-- HTML-Kommentare sowie Inhalte von `script`, `style`, `textarea` und `title` werden nicht verändert.
-- Plugin-CSS und -JavaScript werden nur bei passenden Joomla-Modulen geladen.
-- Cache-Busting der Plugin-Assets über die Joomla-Media-Version beibehalten.
-- Interaction-Werte im Modul werden auf erlaubte Werte begrenzt.
-- Joomla-Media-Metadaten des Hintergrundbildes werden bereinigt.
-- Doppelte Maskierung der Modulklasse beseitigt.
-- Copyright-Angabe auf WM-Loose korrigiert.
-- Mindestanforderungen im Installer: Joomla 5.0.0 und PHP 8.1.0.
-
-### Beibehalten
-- Eigenständiges WML Particles Modul.
-- System-Plugin für normale Joomla-Module mit der CSS-Klasse `wml-particles`.
-- Standard- und Winterdarstellung.
-- Vorhandene Partikel-, Hintergrund-, Mobilgeräte- und Interaktionseinstellungen.
+- Vorherige stabile Version. Unverändert als Grundlage übernommen.

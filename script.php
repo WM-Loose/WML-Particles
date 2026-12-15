@@ -7,6 +7,7 @@
 defined('_JEXEC') or die;
 
 use Joomla\CMS\Factory;
+use Joomla\CMS\Filesystem\Folder;
 use Joomla\Database\DatabaseInterface;
 
 class pkg_wmparticlesInstallerScript
@@ -37,6 +38,25 @@ class pkg_wmparticlesInstallerScript
 
     public function postflight($type, $parent): void
     {
+        // Remove only the two media directories owned by WML Particles.
+        // Joomla may leave these directories behind when uninstalling the
+        // package because media folders are not always removed recursively.
+        if ($type === 'uninstall') {
+            $mediaDirectories = [
+                JPATH_ROOT . '/media/plg_system_wmparticlessection',
+                JPATH_ROOT . '/media/mod_wmparticles',
+            ];
+
+            foreach ($mediaDirectories as $directory) {
+                // Never follow a symlink and never touch any parent/shared folder.
+                if (is_dir($directory) && !is_link($directory)) {
+                    Folder::delete($directory);
+                }
+            }
+
+            return;
+        }
+
         if ($type !== 'install' && $type !== 'discover_install') {
             return;
         }
