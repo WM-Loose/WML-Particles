@@ -1,22 +1,14 @@
 # Changelog – WML Particles
 
-## 2.0.1 – Sicherheit und Stabilität
+## 2.0.1 – Sicherheitsupdate und Stabilität
 
-- XSS-Sicherheitslücke in der HTML-Verarbeitung des System-Plugins behoben: Das Plugin schreibt keine Attribute oder HTML-Elemente mehr in den Seiteninhalt um.
-- Plugin-Konfiguration wird sicher als JSON mit JSON_HEX_* ausgegeben.
-- Partikelcontainer werden ausschließlich über sichere DOM-Methoden initialisiert.
+- **XSS-Sicherheitslücke behoben:** Das System-Plugin schreibt vorhandenes Seiten-HTML nicht mehr mit regulären Ausdrücken um und verändert keine bestehenden Attribute oder HTML-Elemente. Dadurch kann Text wie `class='wml-particles'` innerhalb eines anderen Attributs keine ausführbaren HTML-Elemente mehr einschleusen.
+- Die Plugin-Konfiguration wird als JSON mit den Schutzoptionen `JSON_HEX_TAG`, `JSON_HEX_AMP`, `JSON_HEX_APOS` und `JSON_HEX_QUOT` ausgegeben.
+- Partikelcontainer werden im JavaScript ausschließlich über DOM-Methoden initialisiert; vorhandene HTML-Inhalte werden nicht über `innerHTML` oder `insertAdjacentHTML` eingefügt.
 - Bereits vom eigenständigen Modul initialisierte Container werden übersprungen.
-- Begrenzung auf maximal 30 durch das System-Plugin initialisierte Container pro Seite.
-- Deinstallationsroutine verwendet Joomla\\Filesystem\\Folder und fängt Löschfehler ab.
-- Installationsarchive aus dem korrigierten Quellcode neu erstellt.
-
-
-## 2.0.1 – Sicherheitsupdate
-
-- **Sicherheit:** Das System-Plugin schreibt das HTML der Seite nicht mehr per regulärem Ausdruck um. Dadurch ist eine Cross-Site-Scripting-Lücke (XSS) geschlossen, bei der Text wie `class='wml-particles'` innerhalb eines anderen Attributs dieses Attribut aufbrechen konnte. Das Plugin fügt nur noch eigene, feste CSS-/JS-Verweise und einen JSON-Konfigurationsblock ein; das JavaScript findet die Container mit der Klasse `wml-particles` selbst über das DOM.
-- Höchstens 30 Container pro Seite werden vom System-Plugin animiert.
-- Installationsskript nutzt `Joomla\Filesystem\Folder` statt der in Joomla 5 veralteten Klasse `Joomla\CMS\Filesystem\Folder` (Deinstallation unter Joomla 6).
-- Installations-ZIPs aus dem aktuellen Quellcode neu gebaut; das vollständige Paket liegt als `pkg_wmparticles_v2.0.1.zip` bei.
+- Das System-Plugin initialisiert höchstens 30 Partikelcontainer pro Seite.
+- Das Installationsskript verwendet `Joomla\Filesystem\Folder` und fängt Fehler beim Löschen der eigenen Media-Verzeichnisse ab.
+- Installationsarchive wurden aus dem korrigierten Quellcode neu erstellt.
 
 ## 2.0.0 – Final
 

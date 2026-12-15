@@ -1,22 +1,14 @@
 # Changelog – WML Particles
 
-## 2.0.1 – Security and stability
+## 2.0.1 – Security update and stability
 
-- Fixed an XSS vulnerability in the system plugin's HTML processing: the plugin no longer rewrites page markup or injects attributes into existing elements.
-- Plugin configuration is emitted as JSON using JSON_HEX_* flags.
-- Particle containers are initialized exclusively through safe DOM methods.
+- **Fixed an XSS vulnerability:** The system plugin no longer rewrites existing page HTML with regular expressions or modifies existing attributes or elements. Text such as `class='wml-particles'` inside another attribute can therefore no longer inject executable HTML elements.
+- Plugin configuration is emitted as JSON using the protection flags `JSON_HEX_TAG`, `JSON_HEX_AMP`, `JSON_HEX_APOS`, and `JSON_HEX_QUOT`.
+- Particle containers are initialized exclusively through DOM methods; existing HTML is not inserted through `innerHTML` or `insertAdjacentHTML`.
 - Containers already initialized by the standalone module are skipped.
-- Limited system-plugin initialization to a maximum of 30 containers per page.
-- Uninstallation uses Joomla\\Filesystem\\Folder and catches deletion errors.
-- Rebuilt installation archives from the corrected source code.
-
-
-## 2.0.1 – Security update
-
-- **Security:** The system plugin no longer rewrites page HTML with a regular expression. This closes a cross-site scripting (XSS) issue where text such as `class='wml-particles'` inside another attribute could break out of that attribute. The plugin now only adds its own fixed CSS/JS references and a JSON configuration block; the script finds containers with the `wml-particles` class through the DOM.
-- The system plugin animates at most 30 containers per page.
-- Installer script uses `Joomla\Filesystem\Folder` instead of `Joomla\CMS\Filesystem\Folder`, deprecated in Joomla 5 (uninstall on Joomla 6).
-- Installer ZIPs rebuilt from the current source; the complete package is included as `pkg_wmparticles_v2.0.1.zip`.
+- The system plugin initializes no more than 30 particle containers per page.
+- The installer script uses `Joomla\Filesystem\Folder` and catches errors when deleting its own media directories.
+- Installation archives have been rebuilt from the corrected source code.
 
 ## 2.0.0 – Final
 
