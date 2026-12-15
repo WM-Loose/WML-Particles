@@ -1,57 +1,37 @@
-# WML Particles 1.1.2
+# WML Particles 2.0.0
 
-**Interaktive Partikel- und Schneeflocken-Hintergründe für Joomla 5 und Joomla 6**
+Interaktive Partikel-Hintergründe für Joomla 5 und Joomla 6.
 
-WML Particles bündelt zwei unabhängig nutzbare Joomla-Erweiterungen:
+## Bestandteile
 
-- **WML Particles** – eigenständiges Joomla-Modul mit eigenen Partikel- und Hintergrundoptionen.
-- **System-WML-Particles** – System-Plugin, das einen Partikelhintergrund auf normalen Joomla-Modulen aktiviert, wenn dort die CSS-Klasse `wml-particles` eingetragen ist.
+- **WML Particles Modul:** eigenständiges Joomla-Modul mit individuellen Einstellungen für Darstellung, Partikel, Hintergrund, Mausinteraktion und Mobilgeräte.
+- **System-WML-Particles Plugin:** ergänzt normale Joomla-Module sowie Astroid Sections und Modulpositionen um einen Partikel- oder Winterhintergrund.
 
-## Darstellungsarten
+## Astroid und Modulklassen
 
-Beide Erweiterungen bieten die Auswahl **Standard** oder **Winter**.
+Für Astroid Sections und Modulpositionen in Astroid unter **Benutzerdefinierte Klasse** die folgende Klasse eintragen:
 
-- **Standard:** animierte Partikel mit Verbindungslinien und den bekannten Mausinteraktionen.
-- **Winter:** fallende Schneeflocken ohne Verbindungslinien. Partikelanzahl, Farbe, Größe, Geschwindigkeit, mobile Partikelanzahl und Hintergrundoptionen bleiben nutzbar.
+`wml-particles`
 
-Im Wintermodus werden die nicht benötigten Einstellungen für Linienfarbe, Linien-Deckkraft und Linienstärke ausgeblendet. Die Werte bleiben beim Wechsel zu Standard erhalten.
+Bei normalen Joomla-Modulen wird dieselbe Klasse unter **Erweitert → Modulklasse** eingetragen.
 
-Die Bewegungsgeschwindigkeit **0** stoppt die Animation vollständig. Niedrige Werte von 1 bis 10 ermöglichen eine fein abgestufte, langsame Bewegung.
+## Darstellungsebene
 
-## System-Plugin auf normalen Joomla-Modulen
+Die Partikelanimation liegt transparent über vorhandenen Bildern und Hintergrundflächen. Die Inhalte des Bereichs – einschließlich Texten, Bildern, Links und Buttons – bleiben sichtbar. Die Animation blockiert keine Links oder Bedienelemente.
 
-1. Gewünschtes Joomla-Modul unter **Inhalt → Website-Module** öffnen.
-2. Reiter **Erweitert** öffnen.
-3. Im Feld **Modulklasse** exakt `wml-particles` eintragen.
-4. Speichern.
-5. Die Darstellungsart und Partikeleinstellungen unter **System → Verwalten → Plugins → System-WML-Particles** konfigurieren.
+## Plugin-Einstellungen
 
-Die Klasse wird direkt am Joomla-Modul eingetragen – nicht in Astroid-Sections oder an Astroid-Modulpositionen. Astroid ist nicht erforderlich. Der vorhandene Modulinhalt bleibt unverändert und die Partikel werden dahinter dargestellt.
-
-Bei Hintergrundtyp **Farbe** wird die im Plugin ausgewählte Farbe verwendet. Bei **Transparent** bleibt der vorhandene Modul-/Template-Hintergrund sichtbar.
-
-## Eigenständiges Modul
-
-Das Modul **WML Particles** wird wie ein normales Joomla-Modul erstellt und einer Modulposition zugewiesen. Darstellungsart, Partikel, Hintergrund, Mindesthöhe, Ebene und Mausinteraktion werden direkt in den Moduleinstellungen konfiguriert. Für dieses eigenständige Modul ist die Klasse `wml-particles` nicht erforderlich.
-
-## Funktionen
-
-- Darstellungsarten Standard und Winter
-- Partikel-/Schneeflockenanzahl und separate Anzahl für Mobilgeräte
-- Farbe, Größe und Bewegungsgeschwindigkeit
-- Linienfarbe, Deckkraft und Stärke im Standardmodus
-- Hintergrundfarbe, Transparenz und – im eigenständigen Modul – Hintergrundbild
-- Mausinteraktion und zusätzliche Partikel beim Klicken (je nach Darstellungsart)
-- Unterstützung der Einstellung „Bewegung reduzieren“
-- Eigenständige Nutzung von Modul und Plugin
+Unter **System → Verwalten → Plugins → System-WML-Particles** stehen unter anderem Standard- und Winterdarstellung, Partikelanzahl, Farben, Größe, Geschwindigkeit, Verbindungsabstand und Mausinteraktion zur Verfügung.
 
 ## Installation
 
-1. Vollständiges Joomla-Backup erstellen.
-2. **System → Installieren → Erweiterungen** öffnen.
-3. `WML-Particles-1.1.2.zip` installieren.
-4. Für die Plugin-Funktion `wml-particles` im Feld **Erweitert → Modulklasse** des gewünschten normalen Joomla-Moduls eintragen.
+Die Datei `WML-Particles-2.0.0.zip` über **System → Installieren → Erweiterungen installieren** installieren. Das Paket enthält das eigenständige Modul und das System-Plugin. Das Plugin wird bei der Paketinstallation automatisch aktiviert.
 
-## Lizenz
+## Voraussetzungen
 
-GPL-2.0-or-later. Entwickelt von **WM-Loose – Webdesign & Medien**: https://www.wm-loose.de
+- Joomla 5 oder Joomla 6
+- PHP 8.1 oder höher
+
+## Deinstallation
+
+Das Paket **WML Particles** über den Joomla-Erweiterungsmanager deinstallieren. Das Paket-Installationsskript entfernt zusätzlich die beiden zu WML Particles gehörenden Media-Verzeichnisse. Andere Joomla-Dateien und Verzeichnisse werden nicht verändert.

@@ -1,7 +1,11 @@
-# System-WML-Particles – Plugin 1.1.2
+# System-WML-Particles – Plugin 2.0.0
 
-Das Plugin ergänzt normale Joomla-Module um einen Partikel- oder Winterhintergrund. Im gewünschten Joomla-Modul unter **Erweitert → Modulklasse** exakt **wml-particles** eintragen. Astroid ist nicht erforderlich; die Klasse wird nicht an Astroid-Sections oder Modulpositionen eingetragen.
+Das System-Plugin ergänzt markierte Frontend-Container um einen Partikel- oder Winterhintergrund. Es unterstützt:
 
-Die Plugin-Einstellungen befinden sich unter System → Verwalten → Plugins → System-WML-Particles. Darstellungsart: **Standard** (Partikel mit Verbindungslinien) oder **Winter** (fallende Schneeflocken ohne Linien). Im Wintermodus werden Linienfarbe, Linien-Deckkraft und Linienstärke ausgeblendet; Geschwindigkeit 0 bedeutet vollständigen Stillstand. Hintergrundtyp Farbe verwendet die im Plugin ausgewählte Farbe hinter dem Modulinhalt; Transparent lässt den vorhandenen Hintergrund sichtbar.
+- normale Joomla-Module: unter **Erweitert → Modulklasse** die Klasse `wml-particles` eintragen;
+- Astroid Sections und Astroid-Modulpositionen: in Astroid unter **Benutzerdefinierte Klasse** die Klasse `wml-particles` eintragen.
 
-Das Plugin enthält eine eigene Kopie der Partikel-Engine und funktioniert unabhängig vom eigenständigen WML Particles Modul. Alle markierten normalen Joomla-Module verwenden die zentrale Plugin-Konfiguration.
+Die Plugin-Einstellungen befinden sich unter **System → Verwalten → Plugins → System-WML-Particles**. Die Darstellungsart kann auf **Standard** (Partikel mit Verbindungslinien) oder **Winter** (fallende Schneeflocken) gestellt werden. Weitere Optionen steuern Anzahl, Größe, Farbe, Geschwindigkeit, Verbindungsabstand, Mausinteraktion und reduzierte Bewegung.
+
+Die Animation wird als transparente Ebene über vorhandenen Bildern und Hintergrundflächen angezeigt. Texte, Bilder, Links, Buttons und andere Bedienelemente bleiben sichtbar bzw. bedienbar. Das Plugin verwendet eine eigene lokal eingebundene Partikel-Engine und ist unabhängig vom eigenständigen WML Particles Modul.
+Version 2.0.0 enthält die Unterstützung beliebiger Frontend-Container mit der Klasse `wml-particles`, einschließlich Astroid Sections und Modulpositionen, sowie die korrigierte Ebenen-Reihenfolge der Animation.

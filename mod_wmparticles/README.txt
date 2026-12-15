@@ -1,5 +1,7 @@
-# WML Particles – Joomla-Modul 1.1.2
+# WML Particles – Joomla-Modul 2.0.0
 
-Eigenständiges Joomla-Modul für Joomla 5 und Joomla 6. Die Darstellungsart kann zwischen **Standard** (Partikel mit Verbindungslinien) und **Winter** (fallende Schneeflocken ohne Linien) gewählt werden. Im Wintermodus werden Linienoptionen ausgeblendet; Geschwindigkeit 0 stoppt die Flocken vollständig. Die übrigen Partikel-, Hintergrund-, Mobil- und Bewegungsoptionen bleiben verfügbar.
+Eigenständiges interaktives Joomla-Modul für Joomla 5 und Joomla 6. Die Darstellungsart kann zwischen **Standard** (Partikel mit Verbindungslinien) und **Winter** (fallende Schneeflocken ohne Linien) gewählt werden.
 
-Installation: Das Gesamtpaket WML-Particles-1.1.2.zip über System → Installieren → Erweiterungen installieren. Danach unter Inhalt → Website-Module den Modultyp WML Particles anlegen und konfigurieren. Die Einstellungen werden direkt im Modul vorgenommen. Für dieses eigenständige Modul ist die CSS-Klasse wml-particles nicht erforderlich.
+Das Modul bietet Einstellungen für Partikelanzahl, Mobilgeräte, Größe, Farbe, Geschwindigkeit, Verbindungsabstand, Mindesthöhe, Hintergrundfarbe oder Hintergrundbild, Bildgröße und Bildposition, Mausinteraktion, zusätzliche CSS-Klasse sowie reduzierte Bewegung. Die Partikel-Engine und Stylesheets werden lokal ausgeliefert; ein externes CDN ist nicht erforderlich.
+
+Installation: Das Gesamtpaket `WML-Particles-2.0.0.zip` über **System → Installieren → Erweiterungen installieren** installieren. Anschließend unter **Inhalt → Website-Module** den Modultyp **WML Particles** anlegen und konfigurieren. Die Einstellungen werden direkt im Modul vorgenommen. Für dieses eigenständige Modul ist die CSS-Klasse `wml-particles` nicht erforderlich.

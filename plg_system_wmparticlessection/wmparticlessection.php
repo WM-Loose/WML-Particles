@@ -32,8 +32,8 @@ final class PlgSystemWmparticlessection extends CMSPlugin
             $choice=$p->get('background','custom');
             $bg=$choice==='dark'?'#071923':($choice==='white'?'#ffffff':$hex('background_color','#071923'));
         }
-        // Only normal Joomla module wrappers are enhanced. The public class is
-        // entered in the module's Advanced -> Module Class field; Astroid is not required.
+        // Enhance any frontend container carrying the public class wml-particles.
+        // This includes regular Joomla modules and Astroid sections/module positions.
         // Contents of <script>, <style> and <textarea> elements are skipped unchanged.
         $moduleIndex = 0;
         $result=preg_replace_callback('~<!--.*?-->|<(script|style|textarea|title)\b[^>]*>.*?</\1\s*>|<([a-z][a-z0-9:-]*)\b([^>]*)>~is', function($m) use (&$moduleIndex,$p,$int,$float,$hex,$bg) {
@@ -43,8 +43,8 @@ final class PlgSystemWmparticlessection extends CMSPlugin
             if (!preg_match('/\bclass\s*=\s*(["\'])(.*?)\1/i', $tag, $classMatch)) return $tag;
             $classes=preg_split('/\s+/', trim($classMatch[2]), -1, PREG_SPLIT_NO_EMPTY);
             if (!in_array('wml-particles', $classes, true)) return $tag;
-            // Require a Joomla module chrome wrapper; do not attach to Astroid sections.
-            if (!in_array('moduletable', $classes, true) && !in_array('module', $classes, true)) return $tag;
+            // Any container carrying the public class is supported: Joomla module
+            // chrome, Astroid module-position wrappers and Astroid sections.
             if (preg_match('/\bdata-wm-particles\s*=/i', $tag)) return $tag;
 
             $moduleIndex++;

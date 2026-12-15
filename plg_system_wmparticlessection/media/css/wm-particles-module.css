@@ -1,6 +1,6 @@
 .wm-particles-module{position:relative;isolation:isolate;min-height:var(--wm-particles-height,320px);background:var(--wm-particles-bg,transparent);overflow:hidden;border-radius:inherit}
 .wm-particles-module .wm-particles-image{position:absolute;inset:0;z-index:-1;background-repeat:no-repeat;background-size:var(--wm-particles-bg-size,cover);background-position:var(--wm-particles-bg-position,center center);pointer-events:none}
-.wm-particles-module .wm-particles-canvas{position:absolute;inset:0;z-index:var(--wm-particles-z,0);overflow:hidden;pointer-events:auto}
+.wm-particles-module .wm-particles-canvas{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
 .wm-particles-module .wm-particles-canvas canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
 .wm-particles-module .wm-particles-content{position:relative;z-index:1;min-height:inherit;pointer-events:none}
 .wm-particles-module .wm-particles-content > *{pointer-events:auto}
@@ -8,5 +8,6 @@
 .wm-particles-module .wm-particles-noscript{padding:1rem;font-size:.9rem}
 .wm-particles-module.wm-particles-no-motion .wm-particles-canvas{display:none}
 @media (prefers-reduced-motion:reduce){.wm-particles-module.wm-particles-respect-motion .wm-particles-canvas{display:none}}
+/* The particle canvas overlays images/backgrounds but remains transparent and does not block links or controls. */
 /* Also supports ordinary Joomla module chrome wrappers enhanced by the system plugin. */
 .wm-particles-module > :not(.wm-particles-canvas){position:relative;z-index:1}

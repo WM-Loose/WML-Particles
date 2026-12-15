@@ -1,22 +1,14 @@
-# Änderungsprotokoll – WML Particles
+# Changelog – WML Particles
 
-## Version 2.0.0 – 15.12.2026
+## 2.0.0 – Final
 
-**Verbesserte Deinstallation**
-- Das Paket-Installationsskript entfernt bei der Deinstallation zusätzlich die beiden WML-Particles-Medienverzeichnisse:
-  - `media/plg_system_wmparticlessection`
-  - `media/mod_wmparticles`
-- Die Bereinigung beschränkt sich auf diese beiden eindeutig zu WML Particles gehörenden Verzeichnisse.
-- Andere Joomla-Dateien, Medienverzeichnisse und Erweiterungen werden durch diese zusätzliche Bereinigung nicht gelöscht.
-- Die Deinstallation der Joomla-Erweiterungen selbst übernimmt weiterhin Joomla.
-
-**Unverändert übernommen**
-- Alle Funktionen, Einstellungen und das bisherige Verhalten von Modul und Plugin aus Version 1.1.2.
-- Keine Änderungen an der Partikeldarstellung oder Bedienung.
-
-**Versions- und Systemangaben**
-- Paket, Modul und System-Plugin tragen die Versionsnummer 2.0.0.
-- Mindestanforderungen: Joomla 5 und 6, PHP 8.1.
-
-## Version 1.1.2
-- Vorherige stabile Version und unveränderte funktionale Grundlage für 2.0.0.
+- Eigenständiges WML Particles Modul und System-Plugin in einem Installationspaket.
+- Unterstützung von Joomla 5 und Joomla 6; PHP 8.1 oder höher.
+- System-Plugin unterstützt normale Joomla-Module sowie Astroid Sections und Modulpositionen über die CSS-Klasse `wml-particles`.
+- Partikel- und Winterdarstellung mit zentralen Plugin-Einstellungen.
+- Partikelanimation liegt sichtbar über vorhandenen Bildern und Hintergrundflächen.
+- Inhalte, Links und Bedienelemente bleiben sichtbar und bedienbar.
+- Partikel-Engine und Medien werden lokal ausgeliefert; kein externes CDN erforderlich.
+- Paket-Installationsskript aktiviert das System-Plugin bei der Installation.
+- Bereinigte Deinstallation mit Entfernung der beiden WML-Particles-eigenen Media-Verzeichnisse.
+- Deutsche und englische Dokumentation.

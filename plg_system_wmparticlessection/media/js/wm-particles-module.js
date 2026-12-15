@@ -177,7 +177,8 @@
       ctx.globalAlpha = 1;
       raf = window.requestAnimationFrame(draw);
     }
-    canvas.addEventListener('click', function (ev) {
+    root.addEventListener('click', function (ev) {
+      if (ev.target.closest && ev.target.closest('a,button,input,textarea,select,option,label,[role="button"],[contenteditable="true"]')) return;
       if (!clickPush || wasDragged) { wasDragged = false; return; }
       var pt = pointFromEvent(ev);
       // Add a small cluster at the exact click location.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="plugin" group="system" method="upgrade">
-  <name>System-WML-Particles</name><author>WM-Loose</author><creationDate>2026-10</creationDate><version>2.0.0</version>
-  <description>Vollständige WML-Particles-Engine für normale Joomla-Module. Die CSS-Klasse wml-particles wird im Modul unter Erweitert → Modulklasse eingetragen. Astroid ist nicht erforderlich.</description>
+  <name>System-WML-Particles</name><author>WM-Loose</author><creationDate>2026-12-15</creationDate><version>2.0.0</version>
+  <description>WML Particles System-Plugin für normale Joomla-Module sowie Astroid Sections und Modulpositionen. Die CSS-Klasse wml-particles wird in den jeweiligen benutzerdefinierten Klassen eingetragen. Die Partikel liegen sichtbar über Bildern und Hintergrundflächen, blockieren aber keine Links oder Bedienelemente.</description>
   <license>GNU General Public License version 2 or later</license>
   <files><filename plugin="wmparticlessection">wmparticlessection.php</filename><filename>wmparticlessection.xml</filename><filename>README.txt</filename></files>
   <media destination="plg_system_wmparticlessection" folder="media"><folder>css</folder><folder>js</folder></media>
@@ -10,7 +10,7 @@
           <option value="standard">Standard – Partikel und Verbindungslinien</option>
           <option value="winter">Winter – Schneeflocken</option>
         </field>
-    <field name="note" type="note" label="Verwendung" description="Bei einem normalen Joomla-Modul unter Erweitert → Modulklasse exakt wml-particles eintragen. Die Integration funktioniert unabhängig von Astroid." />
+    <field name="note" type="note" label="Verwendung" description="Die Klasse wml-particles kann bei normalen Joomla-Modulen unter Erweitert → Modulklasse sowie bei Astroid Sections und Modulpositionen unter Benutzerdefinierte Klasse eingetragen werden." />
     <field name="particle_count" type="number" label="Partikelanzahl" default="65" min="10" max="180" step="5" />
     <field name="particle_color" type="color" label="Partikelfarbe" default="#1aa4e0" />
     <field name="line_color" type="color" label="Linienfarbe" default="#1aa4e0" showon="display_mode:standard" />
