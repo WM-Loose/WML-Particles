@@ -16,6 +16,22 @@ WML Particles erweitert Joomla-Websites um animierte Partikelhintergründe. Die 
 - System-Plugin zur Erweiterung vorhandener Module und Layoutbereiche
 - Saubere Installation und Deinstallation
 
+## Animationsbeispiele
+
+Die folgenden Beispiele zeigen die visuellen Effekte von WML Particles in Aktion.
+
+### Schnee-Effekt (Snow Effect)
+
+Animierter Schneefall mit dynamisch bewegten Schneeflocken über einem Bild.
+
+![Snow Animation](images/wm-snow-animation.gif)
+
+### Partikel- und Linien-Effekt (Particles / Lines Effect)
+
+Animierte Partikel und Verbindungslinien erzeugen einen dynamischen visuellen Effekt über einem Bild.
+
+![Particles Animation](images/wm-particles-animation.gif)
+
 ## Voraussetzungen
 
 - Joomla 5 oder Joomla 6
@@ -63,6 +79,22 @@ WML Particles adds animated particle backgrounds to Joomla websites. The extensi
 - Standalone module with configurable settings
 - System plugin for extending particle backgrounds to existing modules and layout containers
 - Clean installation and uninstallation
+
+## Animation Examples
+
+The following examples demonstrate the visual effects of WML Particles in action.
+
+### Snow Effect
+
+Animated snowfall with dynamically moving snowflakes over an image.
+
+![Snow Animation](images/wm-snow-animation.gif)
+
+### Particles / Lines Effect
+
+Animated particles and connecting lines create a dynamic visual effect over an image.
+
+![Particles Animation](images/wm-particles-animation.gif)
 
 ## Requirements
 
