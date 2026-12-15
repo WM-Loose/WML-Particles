@@ -49,7 +49,7 @@ Das Modul **WML Particles** wird wie ein normales Joomla-Modul erstellt und eine
 
 1. Vollständiges Joomla-Backup erstellen.
 2. **System → Installieren → Erweiterungen** öffnen.
-3. `WML-Particles-1.1.1.zip` installieren.
+3. `WML-Particles-1.1.2.zip` installieren.
 4. Für die Plugin-Funktion `wml-particles` im Feld **Erweitert → Modulklasse** des gewünschten normalen Joomla-Moduls eintragen.
 
 ## Lizenz
@@ -109,7 +109,7 @@ Create **WML Particles** like a regular Joomla module and assign it to a module 
 
 1. Create a full Joomla backup.
 2. Open **System → Install → Extensions**.
-3. Install `WML-Particles-1.1.1.zip`.
+3. Install `WML-Particles-1.1.2.zip`.
 4. To use the plugin feature, enter `wml-particles` in **Advanced → Module Class** on the desired regular Joomla module.
 
 ## License
