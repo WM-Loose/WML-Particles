@@ -35,3 +35,9 @@ Install `WML-Particles-2.0.0.zip` through **System → Install → Extensions**.
 ## Uninstallation
 
 Uninstall the **WML Particles** package through Joomla's Extensions Manager. The package installer script also removes the two media directories owned by WML Particles. No unrelated Joomla files or directories are touched.
+
+## Documentation
+
+- [User guide](USER_GUIDE_EN.md)
+- [Description](DESCRIPTION_EN.md)
+- [Changelog](CHANGELOG_EN.md)

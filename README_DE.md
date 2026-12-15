@@ -35,3 +35,9 @@ Die Datei `WML-Particles-2.0.0.zip` über **System → Installieren → Erweiter
 ## Deinstallation
 
 Das Paket **WML Particles** über den Joomla-Erweiterungsmanager deinstallieren. Das Paket-Installationsskript entfernt zusätzlich die beiden zu WML Particles gehörenden Media-Verzeichnisse. Andere Joomla-Dateien und Verzeichnisse werden nicht verändert.
+
+## Dokumentation
+
+- [Bedienungsanleitung](BEDIENUNGSANLEITUNG_DE.md)
+- [Beschreibung](BESCHREIBUNG_DE.md)
+- [Changelog](CHANGELOG_DE.md)
